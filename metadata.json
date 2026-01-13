@@ -1,0 +1,7 @@
+{
+  "name": "SurgeWise AI",
+  "description": "An AI-powered ride-hailing demand surge prediction system that analyzes location, weather, events, and historical patterns to forecast market demand.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
